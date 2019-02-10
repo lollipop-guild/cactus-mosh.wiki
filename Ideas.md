@@ -1,6 +1,7 @@
 ## Bouncer Pursuit
 
 A bouncer appears and pursues the player to kick them out of the club. They have a very wide-rounded pursuit path based on how big the pit is - the bigger the pit the more the player and the bouncer mirror each other on opposite sides of the pit. Every time the player knocks someone into the pit, the bouncer will sway towards the hurt dancer as if checking on them, this buys the player more time to get away and to build up the pit. After a certain amount of time, indicated by the bouncer progressively getting angrier, the bouncer will charge at the player through the middle of the pit. When the bouncer reaches the middle of the mosh pit, they blow a whistle or yell to disband the pit and the dancers go back to a larger crowd. The player must build the mosh pit back up to avoid pursuit again. Maybe add a bouncer or two to progressively make it harder to last. Game ends when the player is caught by the bouncer.
+A layer could be added to the music when this happens, kind of like the bongos when riding Yoshi in Mario World but spooky. 
 
 ## Force of moshage
 
