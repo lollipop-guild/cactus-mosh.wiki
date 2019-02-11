@@ -32,9 +32,10 @@ You're goal is to rescue people from the mosh pit. Your presence incites people 
 
 ### Bouncer
 
-- Bouncer travels towards the densest area of moshers
-- If the player is near the bouncer, the bouncer will seek the player
+- Bouncer travels towards the densest area of **moshers**
+- The bouncer will cast a ray towards the player, if it collides with the player, then the bouncer will seek the player
 - Spawns at a random position off screen
+- Bouncer detracts moshers to other areas of the screen
 
 ### Music & Sound
 - So, I've got the mosh animation using angry eyes and a frown. it's still adorable, but it is a contrast to the sort of contented bobbing that the fruit do before they are moshing. I'm wondering if we could play with that with the music too. Maybe layer and fade in some more distortion and heavier sounds or double-time power chords as the mosh crowd gets bigger and bigger. Like a transition from Green Day to Black Flag.
