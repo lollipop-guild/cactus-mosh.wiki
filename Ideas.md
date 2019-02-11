@@ -15,3 +15,23 @@ You're goal is to rescue people from the mosh pit. Your presence incites people 
 
 - Individuals in the crowd start moshing when they reach a certain velocity. 
 - Navigating the crowd becomes more difficult the more moshers there are.
+
+### Dancing / Meter
+
+- Fill meter w/ dancing
+- Dancing leads to more moshing
+- More moshers makes the meter rise faster
+- Deplete meter when not dancing
+- Proximity to moshers makes the meter rise faster
+- Collision to mosher makes meter rise
+- Dancing makes the player move slower. Takes a few seconds to transition from dancing to walking.
+
+### Camera
+
+- Game world big enough for panning camera
+
+### Bouncer
+
+- Bouncer travels towards the densest area of moshers
+- If the player is near the bouncer, the bouncer will seek the player
+- Spawns at a random position off screen
