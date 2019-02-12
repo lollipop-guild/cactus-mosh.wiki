@@ -33,7 +33,7 @@ You're goal is to rescue people from the mosh pit. Your presence incites people 
 ### Bouncer
 
 - Bouncer travels towards the densest area of **moshers**
-- The bouncer will cast a ray towards the player, if it collides with the player, then the bouncer will seek the player
+- The bouncer will cast a ray towards the player, if it collides with the player, then the bouncer will **dash toward the player**
 - Spawns at a random position off screen
 - Bouncer detracts moshers to other areas of the screen
 
