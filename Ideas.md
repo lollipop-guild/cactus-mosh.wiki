@@ -24,7 +24,13 @@ You're goal is to rescue people from the mosh pit. Your presence incites people 
 - Deplete meter when not dancing
 - Proximity to moshers makes the meter rise faster
 - Collision to mosher makes meter rise
-- Dancing makes the player move slower. Takes a few seconds to transition from dancing to walking.
+- Dancing makes the player move slower. Takes a few seconds to transition from dancing to walking
+
+#### Alternative Dancing / Meter
+- Fill the meter by inciting more dancers to mosh
+- Each iteration of the filling the meter requires the next attempt to require more moshers be created than the last iteration
+- Each successful fill of the meter introduces more bouncers to make the task difficult
+- Meter depletes when bouncers calm moshers down and reduce the number of people moshing
 
 ### Camera
 
