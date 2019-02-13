@@ -13,18 +13,19 @@ You're goal is to rescue people from the mosh pit. Your presence incites people 
 
 ## Mecanics
 
-- Individuals in the crowd start moshing when they reach a certain velocity. 
-- Navigating the crowd becomes more difficult the more moshers there are.
+- ~~Individuals in the crowd start moshing when they reach a certain velocity.~~
+- ~~Navigating the crowd becomes more difficult the more moshers there are.~~
 
 ### Dancing / Meter
 
-- Fill meter w/ dancing
+- ~~Fill meter w/ dancing~~
 - Dancing leads to more moshing
-- More moshers makes the meter rise faster
-- Deplete meter when not dancing
+- ~~More moshers makes the meter rise faster~~
+- ~~Deplete meter when not dancing~~
 - Proximity to moshers makes the meter rise faster
 - Collision to mosher makes meter rise
 - Dancing makes the player move slower. Takes a few seconds to transition from dancing to walking
+  - Kind of implemented with how acceleration works for the player
 
 #### Alternative Dancing / Meter
 - Fill the meter by inciting more dancers to mosh
@@ -38,11 +39,15 @@ You're goal is to rescue people from the mosh pit. Your presence incites people 
 
 ### Bouncer
 
-- Bouncer travels towards the densest area of **moshers**
-- The bouncer will cast a ray towards the player, if it collides with the player, then the bouncer will **dash toward the player**
+- ~~Bouncer travels towards the densest area of **moshers**~~
+- ~~The bouncer will cast a ray towards the player, if it collides with the player, then the bouncer will **dash toward the player**~~
+  - Actually just uses the dot product and distance to determine if dashing should happen
 - Spawns at a random position off screen
-- Bouncer detracts moshers to other areas of the screen
-- Stops moshers from moshing. 
+- ~~Bouncer detracts moshers to other areas of the screen~~
+  - Could do this by setting a negative mosh weight
+- Stops moshers from moshing.
+  - Make this take some time
+  - Add a particle effect of some sort to show the player that this happened
 
 ### Music & Sound
 - So, I've got the mosh animation using angry eyes and a frown. it's still adorable, but it is a contrast to the sort of contented bobbing that the fruit do before they are moshing. I'm wondering if we could play with that with the music too. Maybe layer and fade in some more distortion and heavier sounds or double-time power chords as the mosh crowd gets bigger and bigger. Like a transition from Green Day to Black Flag.
