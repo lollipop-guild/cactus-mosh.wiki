@@ -30,7 +30,8 @@ You're a cactus in a moshpit. You're antics convert people around you into moshe
 - ~~Game world big enough for panning camera~~
 
 ### Fruit & Player
-- Flip sprites to match left and right direction
+- ~~Player: Flip sprites to match left and right direction~~
+- Fruit: Flip sprites to match left and right direction
 
 ### Bouncer
 
