@@ -51,6 +51,10 @@ You're a cactus in a moshpit. You're antics convert people around you into moshe
   - Add a particle effect of some sort to show the player that this happened
 - Change visible attributes of the mosher depending on how fast and how much they have
 
+### Environment
+- Light texture
+- Tables
+
 ### Music & Sound Effects
 - Maybe layer and fade in some more distortion and heavier sounds or double-time power chords as the mosh crowd gets bigger and bigger. Like a transition from Green Day to Black Flag.
 - Bouncer as audio source for bouncer track
