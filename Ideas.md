@@ -25,12 +25,6 @@ You're a cactus in a moshpit. You're antics convert people around you into moshe
 - Dancing makes the player move slower. Takes a few seconds to transition from dancing to walking
   - Kind of implemented with how acceleration works for the player
 
-#### Alternative Dancing / Meter
-- Fill the meter by inciting more dancers to mosh
-- Each iteration of the filling the meter requires the next attempt to require more moshers be created than the last iteration
-- Each successful fill of the meter introduces more bouncers to make the task difficult
-- Meter depletes when bouncers calm moshers down and reduce the number of people moshing
-
 ### Camera
 
 - ~~Game world big enough for panning camera~~
