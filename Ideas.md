@@ -35,7 +35,7 @@ You're goal is to rescue people from the mosh pit. Your presence incites people 
 
 ### Camera
 
-- Game world big enough for panning camera
+- ~~Game world big enough for panning camera~~
 
 ### Fruit & Player
 - Flip sprites to match left and right direction
