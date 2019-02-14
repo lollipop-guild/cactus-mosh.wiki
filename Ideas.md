@@ -37,6 +37,9 @@ You're goal is to rescue people from the mosh pit. Your presence incites people 
 
 - Game world big enough for panning camera
 
+### Fruit & Player
+- Flip sprites to match left and right direction
+
 ### Bouncer
 
 - ~~Bouncer travels towards the densest area of **moshers**~~
