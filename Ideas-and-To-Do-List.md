@@ -6,10 +6,11 @@ You're a cactus in a moshpit. You're antics convert people around you into moshe
 
 - ~~A bouncer appears and pursues the player to kick them out of the club. Maybe add a bouncer or two to progressively make it harder to last. Game ends when the player is caught by the bouncer.~~
 
-## Player Instructions
-- Animation for space to dash
+## Game Flow
+- ~~Animation for space to dash~~
+- Game over / restart overlay after caught by bouncer (display after player's Fall anim)
 
-## Mecanics
+## Mechanics
 
 - ~~Individuals in the crowd start moshing when they reach a certain velocity.~~
 - ~~Navigating the crowd becomes more difficult the more moshers there are.~~
@@ -32,6 +33,7 @@ You're a cactus in a moshpit. You're antics convert people around you into moshe
 ### Fruit & Player
 - ~~Player: Flip sprites to match left and right direction~~
 - Fruit: Flip sprites to match left and right direction
+- Player: Add knockback and fall animation
 
 ### Bouncer
 
@@ -47,8 +49,8 @@ You're a cactus in a moshpit. You're antics convert people around you into moshe
 - Change visible attributes of the mosher depending on how fast and how much they have
 
 ### Environment
-- Light texture
-- Tables
+- ~~Light texture~~
+- ~~Tables~~
 
 ### Music & Sound Effects
 - Maybe layer and fade in some more distortion and heavier sounds or double-time power chords as the mosh crowd gets bigger and bigger. Like a transition from Green Day to Black Flag.
