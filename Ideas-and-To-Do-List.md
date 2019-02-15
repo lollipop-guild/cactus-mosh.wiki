@@ -56,3 +56,5 @@ You're a cactus in a moshpit. You're antics convert people around you into moshe
 - Maybe layer and fade in some more distortion and heavier sounds or double-time power chords as the mosh crowd gets bigger and bigger. Like a transition from Green Day to Black Flag.
 - Bouncer as audio source for bouncer track
 - Muffled/exterior version of audio loop plays on menu screen
+- Guitar and cymbal samples for button presses
+- Stretch: General "club" noise (muffled voices and randomness)
