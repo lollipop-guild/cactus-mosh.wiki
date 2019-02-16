@@ -25,6 +25,8 @@ You're a cactus in a moshpit. You're antics convert people around you into moshe
 - Collision to mosher makes meter rise
 - Dancing makes the player move slower. Takes a few seconds to transition from dancing to walking
   - Kind of implemented with how acceleration works for the player
+- Create meter icon and bar gfx
+- Create level # indicator gfx
 
 ### Camera
 
