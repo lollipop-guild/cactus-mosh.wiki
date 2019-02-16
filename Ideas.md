@@ -47,6 +47,7 @@ You're a cactus in a moshpit. You're antics convert people around you into moshe
   - Make this take some time
   - Add a particle effect of some sort to show the player that this happened
 - Change visible attributes of the mosher depending on how fast and how much they have
+- Wait 30 or so seconds at the start of each new game before pursuing the player. Give them enough time to read instruction posters and experiment with controls.
 
 ### Environment
 - ~~Light texture~~
