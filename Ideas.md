@@ -26,7 +26,7 @@ You're a cactus in a moshpit. You're antics convert people around you into moshe
 - Dancing makes the player move slower. Takes a few seconds to transition from dancing to walking
   - Kind of implemented with how acceleration works for the player
 - Add % complete reward for bumping into non-moshing fruit and turning them into moshers
-- Create meter icon and bar gfx
+- ~~Create meter icon and bar gfx~~
 - Create level # indicator gfx
 - Add some particle effects to the bar and level indicator when a the bar is maxed and a new level is reached
 
