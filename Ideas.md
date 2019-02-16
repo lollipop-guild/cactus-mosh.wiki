@@ -38,6 +38,7 @@ You're a cactus in a moshpit. You're antics convert people around you into moshe
 - ~~Player: Flip sprites to match left and right direction~~
 - Stretch: Fruit flip to the direction they've been bump into by other fruit, objects, or the player
 - ~~Player: Add knockback and fall animation~~
+- Stretch: Fix some of the fruit animations to keep consistent mouths and eyes between animation transitions
 
 ### Bouncer
 
